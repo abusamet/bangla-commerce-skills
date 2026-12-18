@@ -1,0 +1,12 @@
+Fictional sample session (invented data only)
+
+Seller: New order, Rahim Uddin, cotton panjabi L, COD 1,150 taka with
+delivery. Confirm in Banglish.
+Agent (order-confirmation): Assalamu alaikum Rahim bhai, apnar order-ti
+confirm korte chai - Cotton Panjabi (L) x1, delivery charge shoho mot
+COD 1,150 taka. Naam, mobile number ar thikana thik ache kina janaben,
+taholei dispatch korbo.
+
+Seller: Ei lead ta 5 katha khujche, Friday visit korte chay.
+Agent (lead-followup): Score HOT - size, budget signal and visit day are
+clear. Next message confirms Friday and asks only for a preferred time.
